@@ -1,6 +1,6 @@
 {
     "name": "Car Sharing Reservation",
-    "version": "1.0",
+    "version": "19.0.0.0",
     "summary": "Administration of car reservations",
     "description": """
         This module can:
