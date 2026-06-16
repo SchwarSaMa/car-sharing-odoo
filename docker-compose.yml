@@ -1,7 +1,7 @@
 services:
   web:
     build: .
-    command: odoo -c /etc/odoo/odoo.conf -d odoo_dev_db -i base --dev=xml,reload
+    command: odoo -c /etc/odoo/odoo.conf -d odoo_dev_db -i base -i car_sharing --dev=xml,reload
     volumes:
       - ./car_sharing:/mnt/extra-addons/car_sharing
       - ./odoo.conf:/etc/odoo/odoo.conf
