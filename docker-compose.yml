@@ -1,7 +1,7 @@
 services:
   web:
     build: .
-    command: sh -c "exec odoo --dev=xml,reload"
+    command: odoo -c /etc/odoo/odoo.conf -d odoo_dev_db -i base -i car_sharing --dev=xml,reload
     volumes:
       - ./car_sharing:/mnt/extra-addons/car_sharing
       - ./odoo.conf:/etc/odoo/odoo.conf
@@ -13,10 +13,6 @@ services:
       - "8069:8069"
     environment:
       - ODOO_STAGE=dev
-      - ODOO_DB_HOST=db
-      - ODOO_DB_PORT=5432
-      - ODOO_DB_USER=odoo
-      - ODOO_DB_PASSWORD=odoo
   db:
     image: postgres:15
     volumes:
