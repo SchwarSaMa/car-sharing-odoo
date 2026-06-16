@@ -4,4 +4,7 @@ db_host = db
 db_user = odoo
 db_password = odoo
 db_port = 5432
+
 addons_path = /usr/lib/python3/dist-packages/odoo/addons,/mnt/extra-addons
+
+without_demo = False
